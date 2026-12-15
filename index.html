@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lune Pulse demo</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: #f6f7f8; color: #111; }
+  main { max-width: 560px; margin: 0 auto; padding: 48px 16px; }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  p { margin: 0 0 24px; color: #555; }
+  a.app { display: block; padding: 16px 18px; margin-bottom: 12px; border-radius: 14px; background: #fff; border: 1px solid #e3e5e8; color: inherit; text-decoration: none; }
+  a.app strong { display: block; font-size: 17px; }
+  a.app span { color: #666; font-size: 14px; }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } p, a.app span { color: #aaa; } a.app { background: #1b1c1e; border-color: #2c2e31; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lune Pulse demo</h1>
+  <p>Three portals on one shared store.</p>
+  <a class="app" href="/pulse-admin/"><strong>Pulse Admin</strong><span>Lune's console</span></a>
+  <a class="app" href="/pulse-lunehub/"><strong>LuneHub</strong><span>The bank's portal</span></a>
+  <a class="app" href="/pulse-mobile-demo/"><strong>Wallet</strong><span>The customer's app · <a href="/pulse-mobile-demo/?new">new customer</a></span></a>
+</main>
+</body>
+</html>
